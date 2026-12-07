@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | WAYPOINT</title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a class="logo" href="index.html"><img src="assets/images/logo.png" alt="WAYPOINT - Discover, Explore, Remember"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a class="login" href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Questions or suggestions? Send us a note.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <form class="form-box" novalidate data-success="Thank you! Your message was received. (Demo only: nothing was actually sent.)">
+          <label for="fullname">Name</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Your name">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <label for="note">Message</label>
+          <textarea id="note" name="note" rows="5" placeholder="Write your message..."></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+          <p class="message"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <img src="assets/images/logo.png" alt="WAYPOINT">
+        <p>Travel Discovery &amp; Journal · Academic project</p>
+      </div>
+      <div>
+        <a href="destinations.html">Destinations</a>
+        <a href="categories.html">Categories</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/forms.js"></script>
+</body>
+</html>

@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "name": "Santorini",
+    "country": "Greece",
+    "category": "Coastal Escapes",
+    "description": "A Greek island known for its whitewashed villages, blue-domed churches, and views over the Aegean Sea.",
+    "highlights": [
+      "Oia village",
+      "Caldera views",
+      "Red Beach"
+    ],
+    "bestTime": "April to June and September to October",
+    "duration": "3–4 days",
+    "tags": [
+      "island",
+      "sea",
+      "architecture",
+      "sunset"
+    ],
+    "image": "assets/images/santorini.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Amalfi Coast",
+    "country": "Italy",
+    "category": "Coastal Escapes",
+    "description": "A scenic stretch of southern Italian coastline with colorful villages, dramatic cliffs, and seaside roads.",
+    "highlights": [
+      "Amalfi town",
+      "Ravello",
+      "Coastal viewpoints"
+    ],
+    "bestTime": "May to June and September",
+    "duration": "3–5 days",
+    "tags": [
+      "coast",
+      "villages",
+      "sea",
+      "scenery"
+    ],
+    "image": "assets/images/amalfi-coast.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Maldives",
+    "country": "Maldives",
+    "category": "Coastal Escapes",
+    "description": "A tropical island destination famous for clear turquoise water, coral reefs, and quiet beaches.",
+    "highlights": [
+      "Snorkeling reefs",
+      "Local island beaches",
+      "Lagoon views"
+    ],
+    "bestTime": "November to April",
+    "duration": "5–7 days",
+    "tags": [
+      "islands",
+      "beaches",
+      "snorkeling",
+      "tropical"
+    ],
+    "image": "assets/images/maldives.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Positano",
+    "country": "Italy",
+    "category": "Coastal Escapes",
+    "description": "A picturesque seaside village on the Amalfi Coast, recognized for its colorful houses and steep streets.",
+    "highlights": [
+      "Spiaggia Grande",
+      "Village lanes",
+      "Sea-view terraces"
+    ],
+    "bestTime": "May to June and September",
+    "duration": "2–3 days",
+    "tags": [
+      "coast",
+      "village",
+      "beach",
+      "photography"
+    ],
+    "image": "assets/images/positano.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Sharm El Sheikh",
+    "country": "Egypt",
+    "category": "Coastal Escapes",
+    "description": "An Egyptian Red Sea resort city known for coral reefs, clear water, and nearby desert landscapes.",
+    "highlights": [
+      "Ras Mohammed National Park",
+      "Naama Bay",
+      "Old Market"
+    ],
+    "bestTime": "March to May and September to November",
+    "duration": "3–5 days",
+    "tags": [
+      "Red Sea",
+      "beaches",
+      "diving",
+      "Egypt"
+    ],
+    "image": "assets/images/sharm-el-sheikh.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Banff",
+    "country": "Canada",
+    "category": "Nature & Mountains",
+    "description": "A mountain town in the Canadian Rockies surrounded by turquoise lakes, forests, and dramatic peaks.",
+    "highlights": [
+      "Lake Louise",
+      "Moraine Lake",
+      "Banff Gondola"
+    ],
+    "bestTime": "June to September",
+    "duration": "4–6 days",
+    "tags": [
+      "mountains",
+      "lakes",
+      "hiking",
+      "wildlife"
+    ],
+    "image": "assets/images/banff.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Lauterbrunnen",
+    "country": "Switzerland",
+    "category": "Nature & Mountains",
+    "description": "A Swiss alpine valley framed by steep cliffs, green meadows, and impressive waterfalls.",
+    "highlights": [
+      "Staubbach Falls",
+      "Trümmelbach Falls",
+      "Valley trails"
+    ],
+    "bestTime": "May to October",
+    "duration": "2–3 days",
+    "tags": [
+      "valley",
+      "waterfalls",
+      "Alps",
+      "hiking"
+    ],
+    "image": "assets/images/lauterbrunnen.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Iceland",
+    "country": "Iceland",
+    "category": "Nature & Mountains",
+    "description": "An island nation with volcanic landscapes, waterfalls, glaciers, black-sand beaches, and geothermal areas.",
+    "highlights": [
+      "Golden Circle",
+      "Skógafoss",
+      "Jökulsárlón Glacier Lagoon"
+    ],
+    "bestTime": "June to August for long days; September to March for aurora opportunities",
+    "duration": "6–8 days",
+    "tags": [
+      "waterfalls",
+      "volcanoes",
+      "glaciers",
+      "nature"
+    ],
+    "image": "assets/images/iceland.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Dolomites",
+    "country": "Italy",
+    "category": "Nature & Mountains",
+    "description": "A mountain range in northeastern Italy known for distinctive peaks, alpine lakes, and scenic hiking routes.",
+    "highlights": [
+      "Tre Cime di Lavaredo",
+      "Lago di Braies",
+      "Seceda"
+    ],
+    "bestTime": "June to September",
+    "duration": "4–6 days",
+    "tags": [
+      "mountains",
+      "lakes",
+      "hiking",
+      "Alps"
+    ],
+    "image": "assets/images/dolomites.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Plitvice Lakes",
+    "country": "Croatia",
+    "category": "Nature & Mountains",
+    "description": "A national park featuring a chain of clear lakes connected by waterfalls and wooden walking paths.",
+    "highlights": [
+      "Upper Lakes",
+      "Lower Lakes",
+      "Waterfall viewpoints"
+    ],
+    "bestTime": "May to June and September",
+    "duration": "1–2 days",
+    "tags": [
+      "lakes",
+      "waterfalls",
+      "national park",
+      "walking"
+    ],
+    "image": "assets/images/plitvice-lakes.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Petra",
+    "country": "Jordan",
+    "category": "Historic Wonders",
+    "description": "An ancient archaeological city carved into rose-colored rock, once an important center of Nabataean trade.",
+    "highlights": [
+      "The Treasury",
+      "The Monastery",
+      "Siq"
+    ],
+    "bestTime": "March to May and September to November",
+    "duration": "1–2 days",
+    "tags": [
+      "archaeology",
+      "ancient history",
+      "architecture",
+      "Jordan"
+    ],
+    "image": "assets/images/petra.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Kyoto",
+    "country": "Japan",
+    "category": "Historic Wonders",
+    "description": "A former capital of Japan with historic temples, traditional streets, gardens, and seasonal scenery.",
+    "highlights": [
+      "Fushimi Inari Shrine",
+      "Kinkaku-ji",
+      "Gion district"
+    ],
+    "bestTime": "March to May and October to November",
+    "duration": "3–5 days",
+    "tags": [
+      "temples",
+      "culture",
+      "gardens",
+      "traditional"
+    ],
+    "image": "assets/images/kyoto.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Rome",
+    "country": "Italy",
+    "category": "Historic Wonders",
+    "description": "Italy's capital brings together ancient Roman landmarks, historic squares, museums, and lively neighborhoods.",
+    "highlights": [
+      "Colosseum",
+      "Roman Forum",
+      "Pantheon"
+    ],
+    "bestTime": "April to June and September to October",
+    "duration": "3–5 days",
+    "tags": [
+      "ancient history",
+      "architecture",
+      "museums",
+      "city"
+    ],
+    "image": "assets/images/rome.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Luxor",
+    "country": "Egypt",
+    "category": "Historic Wonders",
+    "description": "A city on the Nile often described as an open-air museum because of its remarkable ancient Egyptian sites.",
+    "highlights": [
+      "Karnak Temple",
+      "Valley of the Kings",
+      "Luxor Temple"
+    ],
+    "bestTime": "October to April",
+    "duration": "2–4 days",
+    "tags": [
+      "ancient Egypt",
+      "temples",
+      "archaeology",
+      "Nile"
+    ],
+    "image": "assets/images/luxor.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Machu Picchu",
+    "country": "Peru",
+    "category": "Historic Wonders",
+    "description": "A historic Inca site set high in the Andes, surrounded by mountain scenery and cloud forest.",
+    "highlights": [
+      "Sun Gate",
+      "Temple of the Sun",
+      "Inca terraces"
+    ],
+    "bestTime": "May to September",
+    "duration": "1–2 days",
+    "tags": [
+      "Inca",
+      "archaeology",
+      "mountains",
+      "heritage"
+    ],
+    "image": "assets/images/machu-picchu.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Paris",
+    "country": "France",
+    "category": "Urban Discoveries",
+    "description": "The French capital is known for its landmark architecture, museums, cafés, gardens, and riverside streets.",
+    "highlights": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Montmartre"
+    ],
+    "bestTime": "April to June and September to October",
+    "duration": "3–5 days",
+    "tags": [
+      "architecture",
+      "museums",
+      "cafés",
+      "city"
+    ],
+    "image": "assets/images/paris.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Istanbul",
+    "country": "Türkiye",
+    "category": "Urban Discoveries",
+    "description": "A city spanning Europe and Asia, with historic landmarks, lively markets, and views across the Bosphorus.",
+    "highlights": [
+      "Hagia Sophia",
+      "Grand Bazaar",
+      "Bosphorus waterfront"
+    ],
+    "bestTime": "April to May and September to October",
+    "duration": "3–5 days",
+    "tags": [
+      "markets",
+      "history",
+      "architecture",
+      "Bosphorus"
+    ],
+    "image": "assets/images/istanbul.jpg"
+  },
+  {
+    "id": 18,
+    "name": "New York",
+    "country": "United States",
+    "category": "Urban Discoveries",
+    "description": "A dynamic city of distinctive neighborhoods, landmark skyscrapers, museums, parks, and cultural venues.",
+    "highlights": [
+      "Central Park",
+      "Times Square",
+      "Brooklyn Bridge"
+    ],
+    "bestTime": "April to June and September to October",
+    "duration": "4–6 days",
+    "tags": [
+      "skyline",
+      "museums",
+      "neighborhoods",
+      "city"
+    ],
+    "image": "assets/images/new-york.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Tokyo",
+    "country": "Japan",
+    "category": "Urban Discoveries",
+    "description": "Japan's capital blends modern districts, traditional neighborhoods, food culture, and excellent public transport.",
+    "highlights": [
+      "Shibuya",
+      "Asakusa",
+      "Shinjuku Gyoen"
+    ],
+    "bestTime": "March to May and October to November",
+    "duration": "4–6 days",
+    "tags": [
+      "technology",
+      "culture",
+      "food",
+      "city"
+    ],
+    "image": "assets/images/tokyo.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Barcelona",
+    "country": "Spain",
+    "category": "Urban Discoveries",
+    "description": "A Mediterranean city celebrated for Gaudí architecture, lively public spaces, food markets, and beaches.",
+    "highlights": [
+      "Sagrada Família",
+      "Park Güell",
+      "Gothic Quarter"
+    ],
+    "bestTime": "May to June and September to October",
+    "duration": "3–5 days",
+    "tags": [
+      "architecture",
+      "art",
+      "markets",
+      "coast"
+    ],
+    "image": "assets/images/barcelona.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Wadi Rum",
+    "country": "Jordan",
+    "category": "Desert & Adventure",
+    "description": "A vast desert landscape of sandstone mountains, open valleys, and distinctive rock formations.",
+    "highlights": [
+      "Jebel Umm ad Dami",
+      "Khazali Canyon",
+      "Desert viewpoints"
+    ],
+    "bestTime": "March to May and September to November",
+    "duration": "1–2 days",
+    "tags": [
+      "desert",
+      "sandstone",
+      "camping",
+      "adventure"
+    ],
+    "image": "assets/images/wadi-rum.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Siwa Oasis",
+    "country": "Egypt",
+    "category": "Desert & Adventure",
+    "description": "A remote oasis in Egypt's Western Desert, known for palm groves, salt lakes, and distinctive local culture.",
+    "highlights": [
+      "Shali Fortress",
+      "Salt Lakes",
+      "Cleopatra's Spring"
+    ],
+    "bestTime": "October to April",
+    "duration": "3–4 days",
+    "tags": [
+      "oasis",
+      "desert",
+      "salt lakes",
+      "Egypt"
+    ],
+    "image": "assets/images/siwa-oasis.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Marrakech",
+    "country": "Morocco",
+    "category": "Desert & Adventure",
+    "description": "A historic Moroccan city known for its medina, colorful souks, gardens, and nearby Atlas Mountain landscapes.",
+    "highlights": [
+      "Jemaa el-Fnaa",
+      "Bahia Palace",
+      "Majorelle Garden"
+    ],
+    "bestTime": "March to May and September to November",
+    "duration": "2–4 days",
+    "tags": [
+      "medina",
+      "markets",
+      "culture",
+      "Morocco"
+    ],
+    "image": "assets/images/marrakech.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Sahara Desert",
+    "country": "Morocco",
+    "category": "Desert & Adventure",
+    "description": "A vast desert region with sweeping dunes and wide-open landscapes, offering a memorable desert experience.",
+    "highlights": [
+      "Erg Chebbi dunes",
+      "Merzouga",
+      "Desert landscapes"
+    ],
+    "bestTime": "October to April",
+    "duration": "2–3 days",
+    "tags": [
+      "sand dunes",
+      "desert",
+      "camping",
+      "adventure"
+    ],
+    "image": "assets/images/sahara-desert.jpg"
+  },
+  {
+    "id": 25,
+    "name": "White Desert",
+    "country": "Egypt",
+    "category": "Desert & Adventure",
+    "description": "A protected desert area in Egypt famous for bright chalk rock formations shaped by wind over time.",
+    "highlights": [
+      "Chalk formations",
+      "Crystal Mountain nearby",
+      "Desert landscapes"
+    ],
+    "bestTime": "October to April",
+    "duration": "1–2 days",
+    "tags": [
+      "chalk formations",
+      "desert",
+      "geology",
+      "Egypt"
+    ],
+    "image": "assets/images/white-desert.jpg"
+  }
+]

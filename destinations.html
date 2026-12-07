@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | WAYPOINT</title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a class="logo" href="index.html"><img src="assets/images/logo.png" alt="WAYPOINT - Discover, Explore, Remember"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html" class="active">Destinations</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="login" href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Destinations</h1>
+        <p>Search by name, country or tag, or filter by category.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filters">
+          <input type="search" id="search" placeholder="Search destinations...">
+          <select id="category-filter">
+            <option value="">All Categories</option>
+          </select>
+        </div>
+        <div class="grid" id="destinations-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <img src="assets/images/logo.png" alt="WAYPOINT">
+        <p>Travel Discovery &amp; Journal · Academic project</p>
+      </div>
+      <div>
+        <a href="destinations.html">Destinations</a>
+        <a href="categories.html">Categories</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
