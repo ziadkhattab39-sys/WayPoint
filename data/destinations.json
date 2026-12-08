@@ -18,7 +18,17 @@
       "architecture",
       "sunset"
     ],
-    "image": "assets/images/santorini.jpg"
+    "image": "assets/images/santorini.jpg",
+    "moods": [
+      "relaxation",
+      "romantic",
+      "coastal"
+    ],
+    "funFacts": [
+      "Santorini sits on the edge of a volcanic caldera, formed by a major ancient eruption.",
+      "The island's famous blue domes are especially associated with the village of Oia.",
+      "Many traditional homes were built into the volcanic rock to help keep interiors cool."
+    ]
   },
   {
     "id": 2,
@@ -39,7 +49,18 @@
       "sea",
       "scenery"
     ],
-    "image": "assets/images/amalfi-coast.jpg"
+    "image": "assets/images/amalfi-coast.jpg",
+    "moods": [
+      "relaxation",
+      "romantic",
+      "coastal",
+      "scenic"
+    ],
+    "funFacts": [
+      "The Amalfi Coast is a UNESCO World Heritage Site, recognized for its dramatic cultural landscape.",
+      "The coastal road is famous for its winding route between cliffs and seaside towns.",
+      "Lemons are a major local symbol and are used in regional food and drinks."
+    ]
   },
   {
     "id": 3,
@@ -60,7 +81,18 @@
       "snorkeling",
       "tropical"
     ],
-    "image": "assets/images/maldives.jpg"
+    "image": "assets/images/maldives.jpg",
+    "moods": [
+      "relaxation",
+      "coastal",
+      "adventure",
+      "nature"
+    ],
+    "funFacts": [
+      "The Maldives is made up of around 1,190 coral islands grouped into 26 natural atolls.",
+      "Much of the country is made up of very low-lying islands, making climate change a major concern.",
+      "Its clear lagoons and coral reefs support a rich variety of marine life."
+    ]
   },
   {
     "id": 4,
@@ -81,7 +113,18 @@
       "beach",
       "photography"
     ],
-    "image": "assets/images/positano.jpg"
+    "image": "assets/images/positano.jpg",
+    "moods": [
+      "relaxation",
+      "romantic",
+      "coastal",
+      "photography"
+    ],
+    "funFacts": [
+      "Positano is built into a steep hillside, which is why many streets are connected by stairways.",
+      "The town is part of the Amalfi Coast UNESCO World Heritage Site.",
+      "The dome of the Church of Santa Maria Assunta is one of Positano's best-known landmarks."
+    ]
   },
   {
     "id": 5,
@@ -102,7 +145,18 @@
       "diving",
       "Egypt"
     ],
-    "image": "assets/images/sharm-el-sheikh.jpg"
+    "image": "assets/images/sharm-el-sheikh.jpg",
+    "moods": [
+      "relaxation",
+      "coastal",
+      "adventure",
+      "nature"
+    ],
+    "funFacts": [
+      "Sharm El Sheikh is a gateway to Ras Mohammed National Park, known for its marine habitats.",
+      "The Red Sea's coral reefs support hundreds of coral species and a wide range of fish.",
+      "The city lies between the Red Sea and the rugged mountains of the Sinai Peninsula."
+    ]
   },
   {
     "id": 6,
@@ -123,7 +177,18 @@
       "hiking",
       "wildlife"
     ],
-    "image": "assets/images/banff.jpg"
+    "image": "assets/images/banff.jpg",
+    "moods": [
+      "adventure",
+      "nature",
+      "mountains",
+      "wildlife"
+    ],
+    "funFacts": [
+      "Banff National Park was Canada's first national park, established in 1885.",
+      "Lake Louise gets its striking turquoise color from fine rock particles carried by glacial meltwater.",
+      "The town of Banff sits inside a protected national park in the Canadian Rockies."
+    ]
   },
   {
     "id": 7,
@@ -144,7 +209,18 @@
       "Alps",
       "hiking"
     ],
-    "image": "assets/images/lauterbrunnen.jpg"
+    "image": "assets/images/lauterbrunnen.jpg",
+    "moods": [
+      "adventure",
+      "nature",
+      "mountains",
+      "relaxation"
+    ],
+    "funFacts": [
+      "Lauterbrunnen Valley is known for its many waterfalls, including the famous Staubbach Falls.",
+      "The valley's name is often interpreted as referring to the many springs or fountains in the landscape.",
+      "The valley's steep cliffs and waterfalls create one of the Swiss Alps' most recognizable landscapes."
+    ]
   },
   {
     "id": 8,
@@ -165,7 +241,18 @@
       "glaciers",
       "nature"
     ],
-    "image": "assets/images/iceland.jpg"
+    "image": "assets/images/iceland.jpg",
+    "moods": [
+      "adventure",
+      "nature",
+      "mountains",
+      "photography"
+    ],
+    "funFacts": [
+      "Iceland sits on the Mid-Atlantic Ridge, where the North American and Eurasian tectonic plates move apart.",
+      "The island has many active volcanoes as well as glaciers, sometimes close to one another.",
+      "The name 'Land of Fire and Ice' reflects the contrast between volcanic activity and large ice caps."
+    ]
   },
   {
     "id": 9,
@@ -186,7 +273,18 @@
       "hiking",
       "Alps"
     ],
-    "image": "assets/images/dolomites.jpg"
+    "image": "assets/images/dolomites.jpg",
+    "moods": [
+      "adventure",
+      "nature",
+      "mountains",
+      "photography"
+    ],
+    "funFacts": [
+      "The Dolomites became a UNESCO World Heritage Site in 2009.",
+      "Their pale rock formations can glow pink or orange at sunrise and sunset, a phenomenon known as enrosadira.",
+      "The region spans parts of several provinces in northeastern Italy."
+    ]
   },
   {
     "id": 10,
@@ -207,7 +305,18 @@
       "national park",
       "walking"
     ],
-    "image": "assets/images/plitvice-lakes.jpg"
+    "image": "assets/images/plitvice-lakes.jpg",
+    "moods": [
+      "nature",
+      "relaxation",
+      "adventure",
+      "photography"
+    ],
+    "funFacts": [
+      "Plitvice Lakes National Park is Croatia's oldest and largest national park.",
+      "The park's lakes are separated by natural travertine barriers that continue to form over time.",
+      "The color of the water can shift between turquoise, green, and blue depending on minerals, organisms, and sunlight."
+    ]
   },
   {
     "id": 11,
@@ -228,7 +337,18 @@
       "architecture",
       "Jordan"
     ],
-    "image": "assets/images/petra.jpg"
+    "image": "assets/images/petra.jpg",
+    "moods": [
+      "history",
+      "culture",
+      "adventure",
+      "photography"
+    ],
+    "funFacts": [
+      "Petra was the capital of the Nabataean Kingdom and an important trading center.",
+      "The famous Treasury is a monumental façade carved directly into sandstone.",
+      "Petra's water system included channels, cisterns, and dams that helped manage scarce desert water."
+    ]
   },
   {
     "id": 12,
@@ -249,7 +369,18 @@
       "gardens",
       "traditional"
     ],
-    "image": "assets/images/kyoto.jpg"
+    "image": "assets/images/kyoto.jpg",
+    "moods": [
+      "history",
+      "culture",
+      "relaxation",
+      "photography"
+    ],
+    "funFacts": [
+      "Kyoto served as Japan's capital for more than a thousand years, from 794 until 1868.",
+      "Fushimi Inari Shrine is famous for its thousands of red torii gates along forest paths.",
+      "The city is home to numerous temples, shrines, gardens, and traditional wooden streets."
+    ]
   },
   {
     "id": 13,
@@ -270,7 +401,18 @@
       "museums",
       "city"
     ],
-    "image": "assets/images/rome.jpg"
+    "image": "assets/images/rome.jpg",
+    "moods": [
+      "history",
+      "culture",
+      "city",
+      "photography"
+    ],
+    "funFacts": [
+      "Rome's historic center is part of a UNESCO World Heritage Site.",
+      "The Pantheon has one of the largest unreinforced concrete domes ever built.",
+      "Ancient Roman roads helped connect Rome with far-reaching parts of its empire."
+    ]
   },
   {
     "id": 14,
@@ -291,7 +433,18 @@
       "archaeology",
       "Nile"
     ],
-    "image": "assets/images/luxor.jpg"
+    "image": "assets/images/luxor.jpg",
+    "moods": [
+      "history",
+      "culture",
+      "adventure",
+      "photography"
+    ],
+    "funFacts": [
+      "Ancient Thebes, located in the area of modern Luxor, was a major religious and political center of Egypt.",
+      "Karnak is not a single temple but a vast complex built and expanded by generations of rulers.",
+      "The Valley of the Kings contains royal tombs cut into the limestone hills on the west bank of the Nile."
+    ]
   },
   {
     "id": 15,
@@ -312,7 +465,18 @@
       "mountains",
       "heritage"
     ],
-    "image": "assets/images/machu-picchu.jpg"
+    "image": "assets/images/machu-picchu.jpg",
+    "moods": [
+      "history",
+      "culture",
+      "adventure",
+      "nature"
+    ],
+    "funFacts": [
+      "Machu Picchu was built by the Inca in the fifteenth century.",
+      "The site was constructed high in the Andes, at about 2,430 metres above sea level.",
+      "Many of its terraces helped manage steep slopes and support agriculture."
+    ]
   },
   {
     "id": 16,
@@ -333,7 +497,18 @@
       "cafés",
       "city"
     ],
-    "image": "assets/images/paris.jpg"
+    "image": "assets/images/paris.jpg",
+    "moods": [
+      "culture",
+      "city",
+      "romantic",
+      "photography"
+    ],
+    "funFacts": [
+      "Paris has more than one hundred museums, covering art, history, science, and more.",
+      "The Eiffel Tower was originally built for the 1889 Exposition Universelle.",
+      "The Seine River and its historic riverbanks are part of a UNESCO World Heritage Site."
+    ]
   },
   {
     "id": 17,
@@ -354,7 +529,18 @@
       "architecture",
       "Bosphorus"
     ],
-    "image": "assets/images/istanbul.jpg"
+    "image": "assets/images/istanbul.jpg",
+    "moods": [
+      "culture",
+      "city",
+      "history",
+      "food"
+    ],
+    "funFacts": [
+      "Istanbul is the only major city located across two continents: Europe and Asia.",
+      "The Bosphorus Strait connects the Black Sea with the Sea of Marmara.",
+      "The Grand Bazaar is one of the world's oldest and largest covered markets."
+    ]
   },
   {
     "id": 18,
@@ -375,7 +561,18 @@
       "neighborhoods",
       "city"
     ],
-    "image": "assets/images/new-york.jpg"
+    "image": "assets/images/new-york.jpg",
+    "moods": [
+      "city",
+      "culture",
+      "food",
+      "photography"
+    ],
+    "funFacts": [
+      "New York City is made up of five boroughs: Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.",
+      "Central Park was designed in the nineteenth century and opened in 1858.",
+      "The Statue of Liberty was a gift from France and was dedicated in 1886."
+    ]
   },
   {
     "id": 19,
@@ -396,7 +593,18 @@
       "food",
       "city"
     ],
-    "image": "assets/images/tokyo.jpg"
+    "image": "assets/images/tokyo.jpg",
+    "moods": [
+      "city",
+      "culture",
+      "food",
+      "technology"
+    ],
+    "funFacts": [
+      "Tokyo's metropolitan area is one of the most populous urban areas in the world.",
+      "Shibuya Crossing is known for the large number of pedestrians crossing from several directions at once.",
+      "Tokyo blends historic sites, such as Sensō-ji, with modern districts and architecture."
+    ]
   },
   {
     "id": 20,
@@ -417,7 +625,18 @@
       "markets",
       "coast"
     ],
-    "image": "assets/images/barcelona.jpg"
+    "image": "assets/images/barcelona.jpg",
+    "moods": [
+      "coastal",
+      "city",
+      "culture",
+      "photography"
+    ],
+    "funFacts": [
+      "Barcelona's Park Güell and several other works by Antoni Gaudí are UNESCO World Heritage Sites.",
+      "Construction of the Sagrada Família began in 1882 and the basilica remains an evolving architectural project.",
+      "Barcelona's Eixample district is known for its distinctive grid layout and chamfered street corners."
+    ]
   },
   {
     "id": 21,
@@ -438,7 +657,18 @@
       "camping",
       "adventure"
     ],
-    "image": "assets/images/wadi-rum.jpg"
+    "image": "assets/images/wadi-rum.jpg",
+    "moods": [
+      "adventure",
+      "nature",
+      "desert",
+      "photography"
+    ],
+    "funFacts": [
+      "Wadi Rum is a UNESCO World Heritage Site recognized for both natural and cultural value.",
+      "The landscape includes sandstone mountains, narrow canyons, and ancient rock inscriptions.",
+      "The area has been inhabited by communities including the Bedouin for thousands of years."
+    ]
   },
   {
     "id": 22,
@@ -459,7 +689,18 @@
       "salt lakes",
       "Egypt"
     ],
-    "image": "assets/images/siwa-oasis.jpg"
+    "image": "assets/images/siwa-oasis.jpg",
+    "moods": [
+      "relaxation",
+      "culture",
+      "desert",
+      "nature"
+    ],
+    "funFacts": [
+      "Siwa has a distinct Amazigh (Berber) cultural heritage and its own local language variety.",
+      "Shali, the historic heart of Siwa, was built largely from a local mixture of salt, mud, and palm materials.",
+      "The oasis is known for date palms, olive groves, and natural salt lakes."
+    ]
   },
   {
     "id": 23,
@@ -480,7 +721,18 @@
       "culture",
       "Morocco"
     ],
-    "image": "assets/images/marrakech.jpg"
+    "image": "assets/images/marrakech.jpg",
+    "moods": [
+      "culture",
+      "city",
+      "food",
+      "adventure"
+    ],
+    "funFacts": [
+      "Jemaa el-Fnaa is a major public square in Marrakech and part of the city's UNESCO-listed medina.",
+      "The medina's souks are traditionally organized around different crafts and trades.",
+      "The Koutoubia Mosque's minaret has influenced the design of other notable minarets in the region."
+    ]
   },
   {
     "id": 24,
@@ -501,7 +753,18 @@
       "camping",
       "adventure"
     ],
-    "image": "assets/images/sahara-desert.jpg"
+    "image": "assets/images/sahara-desert.jpg",
+    "moods": [
+      "adventure",
+      "nature",
+      "desert",
+      "photography"
+    ],
+    "funFacts": [
+      "The Sahara is the world's largest hot desert, stretching across much of North Africa.",
+      "The Sahara contains more than just sand dunes: it also includes rocky plateaus, gravel plains, and mountains.",
+      "Erg Chebbi is one of Morocco's best-known dune fields, near the town of Merzouga."
+    ]
   },
   {
     "id": 25,
@@ -522,6 +785,17 @@
       "geology",
       "Egypt"
     ],
-    "image": "assets/images/white-desert.jpg"
+    "image": "assets/images/white-desert.jpg",
+    "moods": [
+      "adventure",
+      "nature",
+      "desert",
+      "photography"
+    ],
+    "funFacts": [
+      "The White Desert is known for chalk formations sculpted by wind erosion.",
+      "Its bright rock shapes stand out against the surrounding golden desert landscape.",
+      "The area is part of Egypt's Western Desert and is protected as a national park."
+    ]
   }
 ]

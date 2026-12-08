@@ -40,6 +40,30 @@ function startPage() {
     };
   }
 
+  if (document.getElementById("mood-options")) {
+    var moodOptions = document.getElementById("mood-options");
+    var moodResults = document.getElementById("mood-results");
+    var moodHead = document.getElementById("mood-results-head");
+    var moodTitle = document.getElementById("mood-results-title");
+    var moodLabels = { relaxation: "Relax & Escape", adventure: "Adventure & Nature", history: "History & Culture", city: "City Exploration" };
+    moodOptions.addEventListener("click", function (event) {
+      var button = event.target.closest("[data-mood]");
+      if (!button) return;
+      var mood = button.dataset.mood;
+      moodOptions.querySelectorAll(".mood-card").forEach(function (item) { item.classList.toggle("selected", item === button); });
+      var matches = destinations.filter(function (d) { return (d.moods || []).includes(mood); });
+      moodTitle.textContent = moodLabels[mood] + " — places for your kind of journey";
+      moodHead.hidden = false;
+      showCards(matches, "mood-results", "No destinations found for this mood.");
+      moodResults.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+    document.getElementById("clear-mood").addEventListener("click", function () {
+      moodOptions.querySelectorAll(".mood-card").forEach(function (item) { item.classList.remove("selected"); });
+      moodHead.hidden = true;
+      moodResults.innerHTML = "";
+    });
+  }
+
   if (document.getElementById("destinations-grid")) {
     var search = document.getElementById("search");
     var select = document.getElementById("category-filter");
@@ -97,6 +121,8 @@ function startPage() {
         '<h3>Highlights</h3><ul><li>' + d.highlights.join("</li><li>") + '</li></ul>' +
         '<p><strong>Best time to visit:</strong> ' + d.bestTime + '</p>' +
         '<p><strong>Suggested duration:</strong> ' + d.duration + '</p>' +
+        '<div class="details-moods"><h3>Travel moods</h3><div class="mood-tags">' + (d.moods || []).map(function (m) { return '<span class="mood-tag">' + m.replace(/-/g, ' ') + '</span>'; }).join('') + '</div></div>' +
+        '<section class="fun-facts"><span class="eyebrow dark-eyebrow">A LITTLE MORE TO KNOW</span><h2>Did you know?</h2><ul>' + (d.funFacts || []).map(function (fact) { return '<li>' + fact + '</li>'; }).join('') + '</ul></section>' +
         '<button class="btn ' + (saved ? 'outline' : 'secondary') + ' fav-btn" data-id="' + d.id + '">' +
         (saved ? 'Remove from Favorites' : 'Add to Favorites') + '</button></div>';
     };

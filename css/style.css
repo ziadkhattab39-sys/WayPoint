@@ -97,7 +97,7 @@ header {
 .hero {
   background:
     linear-gradient(90deg, rgba(23, 59, 69, 0.85), rgba(23, 59, 69, 0.2)),
-    url("../assets/images/Teal\ and\ Gold\ World\ Travel\ Sky.png") center / cover;
+    url("../assets/images/santorini.jpg") center / cover;
   color: #fff;
   padding: 110px 0;
 }
@@ -238,3 +238,87 @@ footer { background: var(--ocean); color: var(--sand); padding: 30px 0; margin-t
 footer img { height: 48px; width: auto; }
 footer a { color: var(--sand); margin-right: 16px; }
 footer p { font-size: 0.85rem; opacity: 0.8; margin-top: 8px; }
+
+/* ---------- Refined home page ---------- */
+html { scroll-behavior: smooth; }
+.hero-home {
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(15, 43, 49, 0.94) 0%, rgba(23, 59, 69, 0.78) 48%, rgba(23, 59, 69, 0.18) 100%),
+    url("../assets/images/santorini.jpg") center 48% / cover;
+}
+.hero-content { padding-top: 76px; padding-bottom: 76px; }
+.eyebrow { display: inline-block; color: #e9b39d; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; margin-bottom: 16px; }
+.dark-eyebrow { color: var(--sea); }
+.hero-home h1 { max-width: 650px; font-size: clamp(2.7rem, 6vw, 4.7rem); letter-spacing: -0.045em; }
+.hero-home h1 span { color: #e8a184; }
+.hero-home p { max-width: 510px; color: rgba(255,255,255,0.88); font-size: 1.08rem; line-height: 1.8; }
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
+.hero-link { color: #fff; text-decoration: none; font-size: 0.92rem; border-bottom: 1px solid rgba(255,255,255,0.5); padding-bottom: 4px; }
+.hero-link:hover { color: #e8a184; border-color: #e8a184; }
+.hero-note { display: flex; align-items: center; gap: 10px; margin-top: 48px; color: rgba(255,255,255,0.72); font-size: 0.78rem; letter-spacing: 0.04em; }
+.hero-note-line { width: 34px; height: 1px; background: var(--terracotta); }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
+.section-heading h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.25; letter-spacing: -0.025em; }
+.section-heading > p { max-width: 300px; color: #68716d; font-size: 0.94rem; }
+.mood-section { padding-top: 68px; padding-bottom: 66px; }
+.mood-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 28px; }
+.mood-card { min-height: 160px; padding: 22px 18px; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 7px; border: 1px solid #e2ddcf; border-radius: 14px; background: rgba(255,255,255,0.72); color: var(--charcoal); cursor: pointer; transition: transform 0.2s, border-color 0.2s, background 0.2s, box-shadow 0.2s; }
+.mood-card:hover { transform: translateY(-4px); border-color: var(--sea); box-shadow: 0 8px 24px rgba(23,59,69,0.09); }
+.mood-card.selected { background: var(--ocean); border-color: var(--ocean); color: #fff; }
+.mood-icon { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: #e4efeb; color: var(--ocean); font-size: 1.25rem; margin-bottom: 8px; }
+.mood-card.selected .mood-icon { background: rgba(255,255,255,0.16); color: #fff; }
+.mood-card strong { font-family: "Poppins", sans-serif; font-size: 0.94rem; }
+.mood-card small { color: #737d78; font-size: 0.78rem; line-height: 1.45; }
+.mood-card.selected small { color: rgba(255,255,255,0.72); }
+.mood-results-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 32px; }
+.mood-results-head h3 { color: var(--ocean); font-family: "Poppins", sans-serif; font-size: 1.15rem; }
+.text-button { border: 0; background: none; color: var(--sea); font: inherit; cursor: pointer; }
+.text-button:hover, .section-link:hover { color: var(--terracotta); }
+.mood-results { margin-top: 16px; }
+.featured-section { padding-top: 58px; padding-bottom: 70px; background: #ebe7dc; }
+.section-link { color: var(--sea); text-decoration: none; font-size: 0.9rem; font-weight: 600; white-space: nowrap; }
+.featured-section .card { box-shadow: 0 5px 18px rgba(23,59,69,0.08); }
+.closing-section { padding: 54px 0; background: var(--ocean); color: var(--sand); }
+.closing-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.closing-inner h2 { color: var(--sand); font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.2; }
+.closing-inner .eyebrow { margin-bottom: 10px; }
+
+/* ---------- Destination information additions ---------- */
+.details-moods { margin-top: 22px; }
+.details-moods h3 { margin-top: 0; }
+.mood-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.mood-tag { display: inline-block; padding: 5px 12px; border-radius: 999px; background: #e4efeb; color: var(--ocean); font-size: 0.78rem; text-transform: capitalize; }
+.fun-facts { margin-top: 28px; padding: 24px; border-left: 3px solid var(--terracotta); border-radius: 0 14px 14px 0; background: #fff; box-shadow: 0 4px 18px rgba(23,59,69,0.07); }
+.fun-facts .eyebrow { margin-bottom: 7px; }
+.fun-facts h2 { font-size: 1.55rem; margin-bottom: 12px; }
+.fun-facts ul { list-style: none; padding: 0; }
+.fun-facts li { position: relative; padding: 0 0 0 22px; margin: 11px 0; color: #59635f; font-size: 0.92rem; }
+.fun-facts li::before { content: "✦"; position: absolute; left: 0; top: 1px; color: var(--terracotta); }
+
+/* ---------- Responsive refinements ---------- */
+@media (max-width: 850px) {
+  .mood-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-home { min-height: 470px; background-position: 58% center; }
+}
+@media (max-width: 600px) {
+  .hero-home { min-height: 490px; background-position: 60% center; }
+  .hero-content { padding-top: 62px; padding-bottom: 48px; }
+  .hero-home h1 { font-size: clamp(2.5rem, 12vw, 3.5rem); }
+  .hero-home p { font-size: 0.98rem; }
+  .hero-actions { align-items: flex-start; flex-direction: column; gap: 15px; }
+  .hero-note { margin-top: 34px; }
+  .section-heading, .closing-inner { align-items: flex-start; flex-direction: column; }
+  .section-heading > p { max-width: 100%; }
+  .mood-grid { gap: 10px; }
+  .mood-card { min-height: 150px; padding: 16px 13px; }
+  .mood-card strong { font-size: 0.84rem; }
+  .mood-card small { font-size: 0.72rem; }
+  .mood-results-head { align-items: flex-start; flex-direction: column; }
+  .closing-inner { gap: 20px; }
+}
+[hidden] { display: none !important; }

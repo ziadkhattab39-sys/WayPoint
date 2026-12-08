@@ -26,30 +26,52 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <h1>A world waiting to be <span>explored.</span></h1>
-        <p>Your next destination starts here.</p>
-        <a class="btn secondary" href="destinations.html">Explore Now →</a>
-      </div>
-    </section>
-    <section class="section">
-      <div class="container">
-        <h2>Featured Destinations</h2>
-        <div class="grid" id="featured-grid"></div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="container">
-        <h2>Discover · Explore · Remember</h2>
-        <div class="grid">
-          <a class="tile" href="destinations.html"><h3>Explore Destinations</h3><p>Search all 25 places and find your next trip.</p></a>
-          <a class="tile" href="categories.html"><h3>Browse Categories</h3><p>Coasts, mountains, cities, deserts and more.</p></a>
-          <a class="tile" href="favorites.html"><h3>Save Your Favorites</h3><p>Keep the destinations you want to remember.</p></a>
+    <section class="hero hero-home">
+      <div class="container hero-content">
+        <span class="eyebrow">DISCOVER · EXPLORE · REMEMBER</span>
+        <h1>Find the place<br>that <span>moves you.</span></h1>
+        <p>From quiet coastlines to unforgettable city streets, your next story starts with a destination.</p>
+        <div class="hero-actions">
+          <a class="btn secondary" href="destinations.html">Explore destinations <span aria-hidden="true">→</span></a>
+          <a class="hero-link" href="#travel-mood">Find your travel mood ↓</a>
         </div>
+        <div class="hero-note"><span class="hero-note-line"></span> 25 destinations. Endless ways to explore.</div>
       </div>
     </section>
 
+    <section class="section mood-section" id="travel-mood">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow dark-eyebrow">START WITH A FEELING</span><h2>What kind of journey are you craving?</h2></div>
+          <p>Choose your mood. We’ll find places that match it.</p>
+        </div>
+        <div class="mood-grid" id="mood-options">
+          <button class="mood-card" type="button" data-mood="relaxation"><span class="mood-icon">☀</span><strong>Relax &amp; Escape</strong><small>Slow days and peaceful views</small></button>
+          <button class="mood-card" type="button" data-mood="adventure"><span class="mood-icon">⌁</span><strong>Adventure &amp; Nature</strong><small>Wild landscapes and fresh air</small></button>
+          <button class="mood-card" type="button" data-mood="history"><span class="mood-icon">⌂</span><strong>History &amp; Culture</strong><small>Stories written into places</small></button>
+          <button class="mood-card" type="button" data-mood="city"><span class="mood-icon">▦</span><strong>City Exploration</strong><small>Energy, food and discovery</small></button>
+        </div>
+        <div class="mood-results-head" id="mood-results-head" hidden><h3 id="mood-results-title">Your destinations</h3><button class="text-button" id="clear-mood" type="button">Clear selection ×</button></div>
+        <div class="grid mood-results" id="mood-results" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section featured-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow dark-eyebrow">A FEW PLACES TO BEGIN</span><h2>Featured destinations</h2></div>
+          <a class="section-link" href="destinations.html">View all destinations →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="container closing-inner">
+        <div><span class="eyebrow">YOUR NEXT CHAPTER</span><h2>Somewhere out there<br>is waiting for you.</h2></div>
+        <a class="btn secondary" href="destinations.html">Start exploring →</a>
+      </div>
+    </section>
   </main>
 
   <footer>
