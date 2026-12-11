@@ -305,6 +305,13 @@ html { scroll-behavior: smooth; }
   .hero-home { min-height: 470px; background-position: 58% center; }
 }
 @media (max-width: 600px) {
+  /* Header */
+  .nav {flex-direction: column; justify-content: center; gap: 10px; padding: 8px 0 12px;}
+  .logo img { height: 52px; }
+  .nav ul {display: grid; grid-template-columns: repeat(3, auto); justify-content: center; gap: 8px 22px;}
+  .nav a { font-size: 0.85rem; }
+  .nav a.login { padding: 6px 16px; }
+
   .hero-home { min-height: 490px; background-position: 60% center; }
   .hero-content { padding-top: 62px; padding-bottom: 48px; }
   .hero-home h1 { font-size: clamp(2.5rem, 12vw, 3.5rem); }
