@@ -42,33 +42,61 @@
     <section class="section mood-section" id="travel-mood">
       <div class="container">
         <div class="section-heading">
-          <div><span class="eyebrow dark-eyebrow">START WITH A FEELING</span><h2>What kind of journey are you craving?</h2></div>
+          <div>
+            <span class="eyebrow dark-eyebrow">START WITH A FEELING</span>
+            <h2>What kind of journey are you craving?</h2>
+          </div>
           <p>Choose your mood. We’ll find places that match it.</p>
         </div>
-        <div class="mood-grid" id="mood-options">
-          <button class="mood-card" type="button" data-mood="relaxation"><span class="mood-icon">☀</span><strong>Relax &amp; Escape</strong><small>Slow days and peaceful views</small></button>
-          <button class="mood-card" type="button" data-mood="adventure"><span class="mood-icon">⌁</span><strong>Adventure &amp; Nature</strong><small>Wild landscapes and fresh air</small></button>
-          <button class="mood-card" type="button" data-mood="history"><span class="mood-icon">⌂</span><strong>History &amp; Culture</strong><small>Stories written into places</small></button>
-          <button class="mood-card" type="button" data-mood="city"><span class="mood-icon">▦</span><strong>City Exploration</strong><small>Energy, food and discovery</small></button>
+        <div class="mood-grid" id="mood-options">                            <!--Mark for Index.html-->
+          <button class="mood-card" type="button" data-mood="relaxation">
+            <span class="mood-icon">☀</span>
+            <strong>Relax &amp; Escape</strong>
+            <small>Slow days and peaceful views</small>
+          </button>
+          <button class="mood-card" type="button" data-mood="adventure">
+            <span class="mood-icon">⌁</span>
+            <strong>Adventure &amp; Nature</strong>
+            <small>Wild landscapes and fresh air</small>
+          </button>
+          <button class="mood-card" type="button" data-mood="history">
+            <span class="mood-icon">⌂</span>
+            <strong>History &amp; Culture</strong>
+            <small>Stories written into places</small>
+          </button>
+          <button class="mood-card" type="button" data-mood="city">
+            <span class="mood-icon">▦</span>
+            <strong>City Exploration</strong>
+            <small>Energy, food and discovery</small>
+          </button>
         </div>
-        <div class="mood-results-head" id="mood-results-head" hidden><h3 id="mood-results-title">Your destinations</h3><button class="text-button" id="clear-mood" type="button">Clear selection ×</button></div>
-        <div class="grid mood-results" id="mood-results" aria-live="polite"></div>
+        <div class="mood-results-head" id="mood-results-head" hidden>       <!--Will appear when the user chooses a mood-->
+          <h3 id="mood-results-title">Your destinations</h3>
+          <button class="text-button" id="clear-mood" type="button">Clear selection ×</button>
+        </div>
+        <div class="grid mood-results" id="mood-results" aria-live="polite"></div>    <!--Will be filled using JS-->
       </div>
     </section>
 
     <section class="section featured-section">
       <div class="container">
         <div class="section-heading">
-          <div><span class="eyebrow dark-eyebrow">A FEW PLACES TO BEGIN</span><h2>Featured destinations</h2></div>
+          <div>
+            <span class="eyebrow dark-eyebrow">A FEW PLACES TO BEGIN</span>
+            <h2>Featured destinations</h2>
+          </div>
           <a class="section-link" href="destinations.html">View all destinations →</a>
         </div>
-        <div class="grid" id="featured-grid"></div>
+        <div class="grid" id="featured-grid"></div>     <!--Will be filled using JS--> <!--Mark for index.html-->
       </div>
     </section>
 
     <section class="closing-section">
       <div class="container closing-inner">
-        <div><span class="eyebrow">YOUR NEXT CHAPTER</span><h2>Somewhere out there<br>is waiting for you.</h2></div>
+        <div>
+          <span class="eyebrow">YOUR NEXT CHAPTER</span>
+          <h2>Somewhere out there<br>is waiting for you.</h2>
+        </div>
         <a class="btn secondary" href="destinations.html">Start exploring →</a>
       </div>
     </section>
@@ -80,12 +108,12 @@
         <img src="assets/images/logo.png" alt="WAYPOINT">
         <p>Travel Discovery &amp; Journal · Academic project</p>
       </div>
-      <div>
+      <nav>
         <a href="destinations.html">Destinations</a>
         <a href="categories.html">Categories</a>
         <a href="favorites.html">Favorites</a>
         <a href="contact.html">Contact</a>
-      </div>
+      </nav>
     </div>
   </footer>
 

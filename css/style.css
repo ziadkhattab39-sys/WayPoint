@@ -42,8 +42,7 @@ header {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 10px 24px;
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding: 10px 0;
 }
 
 .logo img { height: 64px; width: auto; }
@@ -97,7 +96,7 @@ header {
 .hero {
   background:
     linear-gradient(90deg, rgba(23, 59, 69, 0.85), rgba(23, 59, 69, 0.2)),
-    url("../assets/images/santorini.jpg") center / cover;
+    url("../assets/images/Teal\ and\ Gold\ World\ Travel\ Sky.png") center / cover;
   color: #fff;
   padding: 110px 0;
 }
@@ -249,7 +248,7 @@ html { scroll-behavior: smooth; }
   overflow: hidden;
   background:
     linear-gradient(90deg, rgba(15, 43, 49, 0.94) 0%, rgba(23, 59, 69, 0.78) 48%, rgba(23, 59, 69, 0.18) 100%),
-    url("../assets/images/santorini.jpg") center 48% / cover;
+    url("../assets/images/Teal\ and\ Gold\ World\ Travel\ Sky.png") center 48% / cover;
 }
 .hero-content { padding-top: 76px; padding-bottom: 76px; }
 .eyebrow { display: inline-block; color: #e9b39d; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; margin-bottom: 16px; }
